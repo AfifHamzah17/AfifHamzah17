@@ -26,56 +26,16 @@ and enjoy the messy part in between: turning raw data into forecasts, maps, and 
 
 ### 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**📚 PUI-Unimed**
-PWA for literacy & arts education — React 18, Vite, Tailwind, PDF reader, offline-ready.
-<br/>`React` `PWA` `Tailwind`
+<a href="https://github.com/AfifHamzah17/tbm-monitoring"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=tbm-monitoring&hide_border=true&theme=default" alt="tbm-monitoring" /></a>
+<a href="https://github.com/AfifHamzah17/HatchCarryDashboard"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=HatchCarryDashboard&hide_border=true&theme=default" alt="HatchCarryDashboard" /></a>
+<a href="https://github.com/AfifHamzah17/PercaMatikaOptimisasi"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=PercaMatikaOptimisasi&hide_border=true&theme=default" alt="PercaMatikaOptimisasi" /></a>
+<a href="https://github.com/AfifHamzah17/palmvegGIS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=palmvegGIS&hide_border=true&theme=default" alt="palmvegGIS" /></a>
+<a href="https://github.com/AfifHamzah17/spraydom"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=spraydom&hide_border=true&theme=default" alt="spraydom" /></a>
+<a href="https://github.com/AfifHamzah17/skripsi"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AfifHamzah17&repo=skripsi&hide_border=true&theme=default" alt="skripsi" /></a>
 
-</td>
-<td width="50%" valign="top">
-
-**📈 PercaMatika**
-Demand forecasting & production planning — LSTM/XGBoost + Bayesian TSSP, served from Cloud Run with a Flask backend on Firestore.
-<br/>`Python` `Flask` `ML` `GCP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🏠 Hatch & Carry**
-GIS dashboard monitoring palm-oil estate sites for PTPN IV Regional 1 Medan — Leaflet maps, role-based auth, admin panel.
-<br/>`React` `Leaflet` `Express` `Firebase`
-
-</td>
-<td width="50%" valign="top">
-
-**🌴 Palm-Veg GIS**
-Interactive spatial visualization & analysis of palm-oil and vegetation data.
-<br/>`React` `Leaflet` `TypeScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📦 EOQ System**
-Stock, delivery & economic-order-quantity analysis with bulk Excel import/export.
-<br/>`Vue` `Node.js`
-
-</td>
-<td width="50%" valign="top">
-
-**🌱 Fertilization Monitoring**
-Vue + Next.js dashboards tracking replanting progress from Google Sheets in real time.
-<br/>`Vue` `Next.js` `Leaflet`
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -83,7 +43,7 @@ Vue + Next.js dashboards tracking replanting progress from Google Sheets in real
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AfifHamzah17&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AfifHamzah17&show_icons=true&hide_border=true&count_private=true&rank_icon=github" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AfifHamzah17&layout=compact&hide_border=true&langs_count=8" />
 
 </div>
