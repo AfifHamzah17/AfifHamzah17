@@ -7,7 +7,7 @@
 I build web applications end to end — from React/Vue frontends to Laravel & Flask backends —
 and enjoy the messy part in between: turning raw data into forecasts, maps, and dashboards people actually use.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-afif--hamzah.web.app-2f80ed?style=flat-square&logo=googlechrome&logoColor=white)](https://afif-hamzah.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-afif--hamzah.dev-2f80ed?style=flat-square&logo=googlechrome&logoColor=white)](https://afif-hamzah.dev/)
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:afifhamzah17@gmail.com)
 
 </div>
